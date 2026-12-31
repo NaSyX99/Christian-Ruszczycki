@@ -1,0 +1,13 @@
+MÓJ PLANER
+
+Na komputerze: otwórz index.html dwuklikiem. Internet nie jest potrzebny.
+
+Na telefonie: wgraj cały folder na dowolny hosting z adresem https
+(np. Netlify, GitHub Pages, własna strona), otwórz adres w telefonie
+i wybierz "Do ekranu początkowego" (iPhone: Safari > Udostępnij).
+
+Plany zapisują się tylko na danym urządzeniu. Przyciski "Zapisz kopię"
+i "Wczytaj kopię" na dole planera przenoszą je na inne urządzenie.
+Zapisuj kopię regularnie: wyczyszczenie danych przeglądarki usuwa plany.
+
+Czcionki: Young Serif i Figtree, licencja SIL Open Font License 1.1.
